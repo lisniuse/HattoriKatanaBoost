@@ -1,0 +1,15 @@
+bin/
+obj/
+_diff_content/
+
+*.user
+*.suo
+*.tmp
+*.log
+
+config.json
+moddbg.log
+
+.vs/
+.idea/
+.vscode/

@@ -1,0 +1,31 @@
+服部的武士刀专属增强 MOD，让这把武器拥有更流畅、更主动的战斗手感。
+
+功能：
+- 提升服部的武士刀普通攻击速度。
+- 左键普攻后接右键，可以瞬发武士刀冲刺斩。
+- 单独按右键可以开启短暂弹反窗口，成功时抵消伤害，并清理部分投掷物和延迟毒伤。
+- 可选开局生成一把金色品质、满随机词条的武士刀。
+- 攻速、弹反、瞬发冲刺斩、开局武器都可以在 MOD 设置界面中单独开启或关闭。
+- 支持中文和英文显示。
+
+说明：
+- 本 MOD 只针对原版 Katana / 服部的武士刀生效。
+- 不会批量修改其他武器。
+- 需要 Dead Cells Core Modding / DCCM 环境。
+
+------------------------------------------------------------
+
+A focused enhancement mod for Hattori's Katana, designed to make the weapon feel faster, sharper, and more responsive.
+
+Features:
+- Faster normal attack speed for Hattori's Katana.
+- After a left-click attack, right click to instantly release the Katana dash slash.
+- Right click alone opens a brief parry window. A successful parry blocks damage and clears some projectiles and delayed poison.
+- Optional startup legendary Katana with full random affixes.
+- Attack speed, parry, instant dash slash, and startup weapon can each be enabled or disabled in the mod settings menu.
+- Chinese and English UI text supported.
+
+Notes:
+- This mod only affects the original Katana / Hattori's Katana.
+- It does not globally modify other weapons.
+- Requires Dead Cells Core Modding / DCCM.
